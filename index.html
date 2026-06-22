@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz</title>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <link rel="stylesheet" href="./static/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+
+    <section class="quiz">
+        <div class="quizCon">
+            <div class="header">
+                <div class="prophile">
+                    <img src="./static/img/user.png" alt="">
+                </div>
+                <p class="name">Guest96</p>
+            </div>
+            <div class="userDate">
+                <div class="userNameCon">
+                    <label for="username"></label>
+                    <input type="text" id="username" placeholder="Adınızı daxil edin" autocomplete="off">
+                    <p class="errorMessage" id="error1">Xahiş olunur adınızı daxil edin!!!</p>
+                </div>
+                <div class="userAvatar">
+                    <p class="dropDown"><span>Avatarınızı seçin  <ion-icon name="chevron-down-outline"></ion-icon></span></p>
+                    <div class="imgCon">
+                        <img src="./static/img/download (1).jpeg" alt="">
+                        <img src="./static/img/download (2).jpeg" alt="">
+                        <img src="./static/img/download (3).jpeg" alt="">
+                        <img src="./static/img/download.jpeg" alt="">
+                        <img src="./static/img/pr1.jpeg" alt="">
+                        <img src="./static/img/user.png" alt="" style="background-color: #4f4f4f;">
+                        <img src="./static/img/download (4).jpeg" alt="">
+                        <img src="./static/img/download (5).jpeg" alt="">
+                        <img src="./static/img/download (6).jpeg" alt="">
+                        <img src="./static/img/images.jpeg" alt="">
+                        <img src="./static/img/images (1).jpeg" alt="">
+                        <img src="./static/img/images (1).png" alt="">
+                        <img src="./static/img/images.png" alt="">
+                    </div>
+                </div>
+                <div class="userQuestionCount">
+                    <label for="count"></label>
+                    <input type="text" id="count" placeholder="Sual sayı :"  autocomplete="off">
+                    <p class="errorMessage" id="error2">Xahiş olunur sual sayını daxil edin!!!</p>
+                </div>
+                <button>Başla :</button>
+
+            </div>
+        </div>
+        <div class="gameCon">
+            <div class="flag">
+                <img src="" alt="">
+            </div>
+            <div class="options">
+                <div class="option optionA">
+                    <i class="fa-solid fa-circle"></i>
+                    <p>Azərbaycan</p>
+                </div>
+                <div class="option optionB">
+                    <i class="fa-solid fa-diamond"></i>
+                    <p>Rus</p>
+                </div>
+                <div class="option optionC">
+                    <i class="fa-solid fa-square-full"></i>
+                    <p>Türkiyə</p>
+                </div>
+                <div class="option optionD">
+                    <i class="fa-solid fa-play"></i>
+                    <p>Almaniya</p>
+                </div>
+            </div>
+            <div class="userPoint">
+                <i class="fa-solid fa-medal"></i>
+                Sizin xalınız :
+                <p>0</p>
+            </div>
+        </div>
+        <div class="resaultCon">
+            <div class="resaultHeader">
+                <img src="" alt="">
+                <p class="resaultName">natiq</p>
+            </div>
+            <p class="questionCount">Ümumi sual sayı : <span>10</span></p>
+            <p class="trueQuestionCount"> Doğru sual sayı : <span>10</span></p>
+            <p class="falseQuestionCount"> Səhf sual sayı : <span>10</span></p>
+            <button class="back">Geri</button>
+        </div>
+    </section>
+    <section class="counter">
+        <div class="counterScreen">3</div>
+    </section>
+
+    <script src="./static/main.js"></script>
+</body>
+
+</html>
